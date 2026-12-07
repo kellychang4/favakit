@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools >= 80", "setuptools-scm >= 8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "favakit"
+dynamic = ["version"]
+description = "FAVA dataset toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Kelly Chang", email = "kchang4@uw.edu" }
+]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+]
+dependencies = [
+  "nibabel", 
+  "numpy", 
+  "torch",
+]
+
+[project.urls]
+homepage = "https://github.com/kellychang4/favakit"
+source = "https://github.com/kellychang4/favakit"
+download = "https://pypi.org/project/favakit/#files"
+tracker = "https://github.com/kellychang4/favakit/issues"
+
+[tool.setuptools.packages.find]
+include = ["favakit*"]
+
+[tool.setuptools.package-data]
+"favakit.data.splits" = ["*.json"]
+
+[tool.setuptools_scm]
